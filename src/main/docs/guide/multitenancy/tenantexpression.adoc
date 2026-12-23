@@ -4,6 +4,11 @@ dependency:io.micronaut.multitenancy:micronaut-multitenancy-annotations[scope="a
 
 NOTE: For Kotlin, add the `micronaut-multitenancy-annotation` dependency in https://docs.micronaut.io/4.4.3/guide/#kaptOrKsp[kapt or ksp scope], and for Groovy add `micronaut-multitenancy-annotation` in compileOnly scope.
 
+[.lang-scala]
+--
+NOTE: In Scala, add `micronaut-multitenancy-annotations` with the `compileOnly` scope. The Micronaut compiler plugin finds it on the compile classpath, not on an annotation processor path.
+--
+
 snippet::io.micronaut.multitenancy.docs.TenantCheckingSecuredController[tags="clazz"]
 
 <1> If `tenantId` (provided by the configured TenantResolver) is equal to `'allowed'` then allow the request.
