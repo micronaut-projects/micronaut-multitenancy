@@ -36,4 +36,4 @@ micronautBuild {
     importMicronautCatalog("micronaut-session")
     importMicronautCatalog("micronaut-validation")
 }
-}
+
