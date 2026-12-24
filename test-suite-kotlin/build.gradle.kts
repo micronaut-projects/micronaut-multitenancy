@@ -9,7 +9,7 @@ repositories {
 }
 
 dependencies {
-    kaptTest(mn.micronaut.inject.kotlin)
+    kaptTest(mn.micronaut.inject.java)
     kaptTest(projects.micronautMultitenancyAnnotations)
     kaptTest(mnSecurity.micronaut.security.annotations)
 
